@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Us | Nexvora Capital</title>
+  <meta name="description" content="Learn about the mission, founder profile slot, and core trading principles." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Header / Navigation -->
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="index.html" class="logo" data-brand-logo>
+        <img
+          class="brand-logo-img"
+          data-brand-logo-img
+          src="assets/nexvora-logo.png"
+          alt="Nexvora Capital logo"
+        />
+        <span class="brand-logo-text" data-brand-logo-text>
+          <span class="brand-gradient">NEXVORA</span> CAPITAL
+        </span>
+      </a>
+      <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle Menu" aria-expanded="false">
+        ☰
+      </button>
+      <nav class="nav-links" id="navLinks" aria-label="Primary navigation">
+        <a href="index.html">Home</a>
+        <a href="bots.html">Trading Bots</a>
+        <a href="brokers.html">Broker &amp; Prop Firm</a>
+        <a href="mentorship.html">Mentorship Class</a>
+        <a href="tools.html">Tools</a>
+        <a href="reviews.html">Reviews</a>
+        <div class="nav-dropdown">
+          <button type="button" class="dropdown-trigger active-link" aria-expanded="false" aria-haspopup="true">
+            More ▾
+          </button>
+          <div class="dropdown-menu">
+            <a href="about.html" class="active-link">About</a>
+            <a href="faq.html">FAQ</a>
+            <a href="contact.html">Contact</a>
+          </div>
+        </div>
+        <a href="mentorship.html" class="btn btn-gold btn-sm">Enrol Now</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="hero-glow"></div>
+      <div class="container">
+        <span class="badge">ABOUT US · <span data-config-text="location">[CITY, COUNTRY]</span></span>
+        <h1>About <span class="brand-gradient" data-config-text="brandName">Nexvora Capital</span></h1>
+        <p class="subtitle">
+          Combining hands-on Forex &amp; Synthetics education with MetaTrader 5 Expert Advisors
+          so traders operate with discipline instead of emotion.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container grid-2">
+        <div class="card">
+          <h3>Our Story</h3>
+          <p style="color: var(--color-text-muted); margin-top: 12px;" data-config-text="aboutStory1">
+            Founded in [City, Country] by [Owner Full Name] ([Owner Handle]), Nexvora Capital focuses on solving a practical challenge facing retail traders: too many people jump into automated trading or live accounts without understanding market structure, drawdown control, or trading psychology.
+          </p>
+          <p style="color: var(--color-text-muted); margin-top: 12px;" data-config-text="aboutStory2">
+            That is why every bot license includes a guided Forex Bootcamp with a coach. Whether trading Forex majors, metals, or synthetic indices, the focus remains the same: trade smarter, protect capital early, and grow stronger over time.
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>Core Principles</h3>
+          <ul class="check-list" style="margin-top: 14px;">
+            <li><strong>Structure Over Guesswork:</strong> Clear rules built around trend confirmation and Smart Money Concepts.</li>
+            <li><strong>Risk Protection First:</strong> Minimal initial risk and automatic breakeven shifts before chasing targets.</li>
+            <li><strong>Coach Before Automation:</strong> Hands-on onboarding so you know what your MT5 Expert Advisor is doing and why.</li>
+            <li><strong>Honest Expectations:</strong> No profit guarantees—just structured execution, testing, and ongoing guidance.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container contact-box card">
+        <h2>Explore the <span class="brand-gradient">Ecosystem</span></h2>
+        <p>Start with the Mentorship Class, inspect the MT5 bots, or test risk sizing with the Command Tools.</p>
+        <div class="contact-actions">
+          <a href="mentorship.html" class="btn btn-gold">Mentorship Class</a>
+          <a href="bots.html" class="btn btn-outline">Trading Bots</a>
+          <a href="tools.html" class="btn btn-outline">Trader Tools</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Structured Multi-Link Footer -->
+  <footer class="footer">
+    <div class="container">
+      <nav class="footer-links" aria-label="Footer navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="tools.html">Forex Resources</a>
+        <a href="bots.html">Trading Bots</a>
+        <a href="brokers.html">Broker &amp; Prop Firm</a>
+        <a href="reviews.html">Reviews</a>
+        <a href="faq.html">FAQ</a>
+        <a href="refund-policy.html">Refund Policy</a>
+        <a href="privacy-policy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Service</a>
+      </nav>
+
+      <!-- Populated automatically from site-config.js -->
+      <div class="footer-socials" id="footerSocials">
+        <a href="#" data-social="tiktok">[TikTok Link]</a>
+        <a href="#" data-social="instagram">[Instagram Link]</a>
+        <a href="#" data-social="youtube">[YouTube Link]</a>
+        <a href="#" data-wa-link="Hi, I would like to learn more about mentorship and bot access.">[WhatsApp Link]</a>
+        <a href="#" data-email-link>[Owner Email]</a>
+      </div>
+
+      <p class="copyright">
+        Copyright &copy; <span id="year">2026</span>
+        <span data-config-text="copyrightOwner">Nexvora Capital</span>. All rights reserved.
+      </p>
+      <p class="disclaimer">
+        Trading forex and synthetic indices involves risk. Educational resources, signals, and automated tools do not guarantee profits. Trade responsibly.
+      </p>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="site-config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

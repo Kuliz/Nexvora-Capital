@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Trading Bots (MT5 EAs) | Nexvora Capital</title>
+  <meta name="description" content="MetaTrader 5 Expert Advisors and automated trading tools with customizable owner product slots." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Header / Navigation -->
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="index.html" class="logo" data-brand-logo>
+        <img
+          class="brand-logo-img"
+          data-brand-logo-img
+          src="assets/nexvora-logo.png"
+          alt="Nexvora Capital logo"
+        />
+        <span class="brand-logo-text" data-brand-logo-text>
+          <span class="brand-gradient">NEXVORA</span> CAPITAL
+        </span>
+      </a>
+      <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle Menu" aria-expanded="false">
+        ☰
+      </button>
+      <nav class="nav-links" id="navLinks" aria-label="Primary navigation">
+        <a href="index.html">Home</a>
+        <a href="bots.html" class="active-link">Trading Bots</a>
+        <a href="brokers.html">Broker &amp; Prop Firm</a>
+        <a href="mentorship.html">Mentorship Class</a>
+        <a href="tools.html">Tools</a>
+        <a href="reviews.html">Reviews</a>
+        <div class="nav-dropdown">
+          <button type="button" class="dropdown-trigger" aria-expanded="false" aria-haspopup="true">
+            More ▾
+          </button>
+          <div class="dropdown-menu">
+            <a href="about.html">About</a>
+            <a href="faq.html">FAQ</a>
+            <a href="contact.html">Contact</a>
+          </div>
+        </div>
+        <a href="mentorship.html" class="btn btn-gold btn-sm">Enrol Now</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="hero-glow"></div>
+      <div class="container">
+        <span class="badge">METATRADER 5 · EXPERT ADVISORS</span>
+        <h1>MT5 <span class="brand-gradient">Trading Bots</span></h1>
+        <p class="subtitle">
+          Built for disciplined market execution with minimal initial risk, automated breakeven
+          protection, and flexible exit controls. Update product names and specs in <code>site-config.js</code>.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container grid-3" id="botsGrid">
+        <article class="card bot-card">
+          <div class="card-header">
+            <span class="status-dot"></span>
+            <span>MT5 Expert Advisor</span>
+          </div>
+          <h3>[Bot / EA Name 1]</h3>
+          <p style="color: var(--color-text-muted); margin: 12px 0 16px;">
+            [Add description of the owner&apos;s primary Expert Advisor — trend filtering, risk control, and entry logic.]
+          </p>
+          <ul class="check-list">
+            <li>Trend-direction &amp; momentum filtering</li>
+            <li>Automatic breakeven protection</li>
+            <li>Flexible hold-for-target or scalp exits</li>
+            <li>Suited for experienced or coached traders</li>
+          </ul>
+        </article>
+
+        <article class="card bot-card">
+          <div class="card-header">
+            <span class="status-dot"></span>
+            <span>MT5 Scalping Engine</span>
+          </div>
+          <h3>[Bot / EA Name 2]</h3>
+          <p style="color: var(--color-text-muted); margin: 12px 0 16px;">
+            [Add description of the owner&apos;s second Expert Advisor — supported pairs, timeframes, and stop management.]
+          </p>
+          <ul class="check-list">
+            <li>Configurable breakeven trigger &amp; offset</li>
+            <li>Trailing stop &amp; profit-target controls</li>
+            <li>Floating close &amp; risk safeguards</li>
+            <li>Built for disciplined drawdown management</li>
+          </ul>
+        </article>
+
+        <article class="card bot-card">
+          <div class="card-header">
+            <span class="status-dot"></span>
+            <span>24/7 Setup Scanner</span>
+          </div>
+          <h3>[Scanner / Tool Name 3]</h3>
+          <p style="color: var(--color-text-muted); margin: 12px 0 16px;">
+            [Add description of any companion indicator, alert tool, or scanner offered by the owner.]
+          </p>
+          <ul class="check-list">
+            <li>Round-the-clock MT5 market monitoring</li>
+            <li>Supports disciplined rule-based entries</li>
+            <li>Reduces emotional chart-staring &amp; FOMO</li>
+            <li>Pairs directly with bootcamp concepts</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <h2>Compare <span class="brand-gradient">Licensing Plans</span></h2>
+          <p>Both plans unlock MetaTrader 5 bot access and include the coach-led Forex Bootcamp.</p>
+        </div>
+        <div class="table-wrapper card">
+          <table class="comparison-table">
+            <thead>
+              <tr>
+                <th>Feature</th>
+                <th>Monthly Access (<span data-config-text="pricing.monthlyPrice">K1,000</span><span data-config-text="pricing.monthlyPeriod">/month</span>)</th>
+                <th>Lifetime License (<span data-config-text="pricing.lifetimePrice">$200</span><span data-config-text="pricing.lifetimePeriod">/once</span>)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>MT5 Expert Advisor Access</td>
+                <td>Active while subscribed</td>
+                <td>Permanent lifetime access</td>
+              </tr>
+              <tr>
+                <td>Free Forex Bootcamp with Coach</td>
+                <td>Included</td>
+                <td>Included</td>
+              </tr>
+              <tr>
+                <td>Renewal Structure</td>
+                <td>Flexible month-to-month</td>
+                <td>One-time payment, no renewals</td>
+              </tr>
+              <tr>
+                <td>Setup &amp; Strategy Support</td>
+                <td>Community &amp; onboarding guide</td>
+                <td>Priority 1-on-1 setup support</td>
+              </tr>
+              <tr>
+                <td>Future EA Upgrades</td>
+                <td>Updates during active term</td>
+                <td>All future upgrades included</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="offer-actions" style="margin-top: 28px;">
+          <a href="mentorship.html#offers" class="btn btn-gold">Choose a Plan on Mentorship Page</a>
+          <a href="#" data-wa-link="Hi, I would like details on your MT5 trading bots." class="btn btn-outline">Ask About Bots on WhatsApp</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="callout card">
+          <h3>Coach-First Prerequisite</h3>
+          <p>
+            Automated tools perform best when operated by traders who understand trend context,
+            lot sizing, and daily drawdown rules. Complete the included bootcamp lessons with a coach
+            and forward-test on a demo account before risking live capital.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Structured Multi-Link Footer -->
+  <footer class="footer">
+    <div class="container">
+      <nav class="footer-links" aria-label="Footer navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="tools.html">Forex Resources</a>
+        <a href="bots.html">Trading Bots</a>
+        <a href="brokers.html">Broker &amp; Prop Firm</a>
+        <a href="reviews.html">Reviews</a>
+        <a href="faq.html">FAQ</a>
+        <a href="refund-policy.html">Refund Policy</a>
+        <a href="privacy-policy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Service</a>
+      </nav>
+
+      <!-- Populated automatically from site-config.js -->
+      <div class="footer-socials" id="footerSocials">
+        <a href="#" data-social="tiktok">[TikTok Link]</a>
+        <a href="#" data-social="instagram">[Instagram Link]</a>
+        <a href="#" data-social="youtube">[YouTube Link]</a>
+        <a href="#" data-wa-link="Hi, I would like to learn more about mentorship and bot access.">[WhatsApp Link]</a>
+        <a href="#" data-email-link>[Owner Email]</a>
+      </div>
+
+      <p class="copyright">
+        Copyright &copy; <span id="year">2026</span>
+        <span data-config-text="copyrightOwner">Nexvora Capital</span>. All rights reserved.
+      </p>
+      <p class="disclaimer">
+        Trading forex and synthetic indices involves risk. Educational resources, signals, and automated tools do not guarantee profits. Trade responsibly.
+      </p>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="site-config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

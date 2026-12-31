@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Refund Policy | Nexvora Capital</title>
+  <meta name="description" content="Refund policy template for digital MT5 Expert Advisor licenses, monthly plans, and coaching bootcamps." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Header / Navigation -->
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="index.html" class="logo" data-brand-logo>
+        <img
+          class="brand-logo-img"
+          data-brand-logo-img
+          src="assets/nexvora-logo.png"
+          alt="Nexvora Capital logo"
+        />
+        <span class="brand-logo-text" data-brand-logo-text>
+          <span class="brand-gradient">NEXVORA</span> CAPITAL
+        </span>
+      </a>
+      <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle Menu" aria-expanded="false">
+        ☰
+      </button>
+      <nav class="nav-links" id="navLinks" aria-label="Primary navigation">
+        <a href="index.html">Home</a>
+        <a href="bots.html">Trading Bots</a>
+        <a href="brokers.html">Broker &amp; Prop Firm</a>
+        <a href="mentorship.html">Mentorship Class</a>
+        <a href="tools.html">Tools</a>
+        <a href="reviews.html">Reviews</a>
+        <div class="nav-dropdown">
+          <button type="button" class="dropdown-trigger" aria-expanded="false" aria-haspopup="true">
+            More ▾
+          </button>
+          <div class="dropdown-menu">
+            <a href="about.html">About</a>
+            <a href="faq.html">FAQ</a>
+            <a href="contact.html">Contact</a>
+          </div>
+        </div>
+        <a href="mentorship.html" class="btn btn-gold btn-sm">Enrol Now</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="badge">LEGAL &amp; POLICIES</span>
+        <h1>Refund <span class="brand-gradient">Policy</span></h1>
+        <p class="subtitle">Last updated: <span data-config-text="policyLastUpdated">[Insert Policy Date]</span></p>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container">
+        <article class="card legal-doc">
+          <h2>1. Digital Software &amp; Educational Services</h2>
+          <p>
+            <span data-config-text="brandName">Nexvora Capital</span> delivers digital products—including MetaTrader 5 Expert Advisor licenses,
+            strategy updates, setup instructions, and live/guided Forex Bootcamp coaching—immediately
+            upon activation. Because digital files and coaching access cannot be returned once delivered,
+            all completed payments are generally non-refundable.
+          </p>
+          <h2>2. Monthly Subscriptions</h2>
+          <p>
+            Monthly plan members may choose not to renew before the next billing cycle starts.
+            Partial-month refunds are not issued once an active month&apos;s MT5 license has been issued.
+          </p>
+          <h2>3. Technical Support &amp; Duplicate Payments</h2>
+          <p>
+            If you experience an accidental duplicate payment or encounter a genuine technical issue
+            preventing your licensed MT5 bot from activating, contact support within 7 days via WhatsApp
+            (<a href="#" data-wa-link="Hi, I need assistance with a payment or activation issue." class="inline-link" data-config-text="phoneDisplay">[+000 000 000 000]</a>)
+            or email
+            (<a href="#" data-email-link class="inline-link" data-config-text="supportEmail">[owner@example.com]</a>)
+            so the issue can be verified and resolved promptly.
+          </p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <!-- Structured Multi-Link Footer -->
+  <footer class="footer">
+    <div class="container">
+      <nav class="footer-links" aria-label="Footer navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="tools.html">Forex Resources</a>
+        <a href="bots.html">Trading Bots</a>
+        <a href="brokers.html">Broker &amp; Prop Firm</a>
+        <a href="reviews.html">Reviews</a>
+        <a href="faq.html">FAQ</a>
+        <a href="refund-policy.html">Refund Policy</a>
+        <a href="privacy-policy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Service</a>
+      </nav>
+
+      <!-- Populated automatically from site-config.js -->
+      <div class="footer-socials" id="footerSocials">
+        <a href="#" data-social="tiktok">[TikTok Link]</a>
+        <a href="#" data-social="instagram">[Instagram Link]</a>
+        <a href="#" data-social="youtube">[YouTube Link]</a>
+        <a href="#" data-wa-link="Hi, I would like to learn more about mentorship and bot access.">[WhatsApp Link]</a>
+        <a href="#" data-email-link>[Owner Email]</a>
+      </div>
+
+      <p class="copyright">
+        Copyright &copy; <span id="year">2026</span>
+        <span data-config-text="copyrightOwner">Nexvora Capital</span>. All rights reserved.
+      </p>
+      <p class="disclaimer">
+        Trading forex and synthetic indices involves risk. Educational resources, signals, and automated tools do not guarantee profits. Trade responsibly.
+      </p>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="site-config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

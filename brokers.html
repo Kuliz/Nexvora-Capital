@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Broker & Prop Firm | Nexvora Capital</title>
+  <meta name="description" content="Configurable broker partner code, referral link slot, and prop firm evaluation notes." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Header / Navigation -->
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="index.html" class="logo" data-brand-logo>
+        <img
+          class="brand-logo-img"
+          data-brand-logo-img
+          src="assets/nexvora-logo.png"
+          alt="Nexvora Capital logo"
+        />
+        <span class="brand-logo-text" data-brand-logo-text>
+          <span class="brand-gradient">NEXVORA</span> CAPITAL
+        </span>
+      </a>
+      <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle Menu" aria-expanded="false">
+        ☰
+      </button>
+      <nav class="nav-links" id="navLinks" aria-label="Primary navigation">
+        <a href="index.html">Home</a>
+        <a href="bots.html">Trading Bots</a>
+        <a href="brokers.html" class="active-link">Broker &amp; Prop Firm</a>
+        <a href="mentorship.html">Mentorship Class</a>
+        <a href="tools.html">Tools</a>
+        <a href="reviews.html">Reviews</a>
+        <div class="nav-dropdown">
+          <button type="button" class="dropdown-trigger" aria-expanded="false" aria-haspopup="true">
+            More ▾
+          </button>
+          <div class="dropdown-menu">
+            <a href="about.html">About</a>
+            <a href="faq.html">FAQ</a>
+            <a href="contact.html">Contact</a>
+          </div>
+        </div>
+        <a href="mentorship.html" class="btn btn-gold btn-sm">Enrol Now</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="hero-glow"></div>
+      <div class="container">
+        <span class="badge">EXECUTION &amp; FUNDING PLATFORMS</span>
+        <h1>Broker &amp; <span class="brand-gradient">Prop Firm Guide</span></h1>
+        <p class="subtitle">
+          Plug in the real owner&apos;s recommended MetaTrader 5 broker, partner code, referral URL,
+          and prop firm evaluation notes inside <code>site-config.js</code>.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <article class="card featured-offer partner-feature">
+          <span class="offer-eyebrow">RECOMMENDED PARTNER BROKER</span>
+          <h2 data-config-text="partnerBroker.name">[Partner Broker Name]</h2>
+          <p style="color: var(--color-text-muted); max-width: 680px; margin: 12px auto 22px;">
+            Trade <span data-config-text="partnerBroker.markets">Forex pairs, Metals, and Synthetic Indices</span>
+            with MetaTrader 5 compatibility for automated Expert Advisors.
+          </p>
+          <div class="code-box">
+            <span>Owner Partner Code</span>
+            <div class="code-row">
+              <strong data-config-text="partnerBroker.code">[PARTNER-CODE]</strong>
+              <button type="button" class="btn btn-gold btn-sm" data-copy-config="partnerBroker.code">Copy Code</button>
+            </div>
+          </div>
+          <div class="offer-actions" style="margin-top: 22px;">
+            <a
+              href="#"
+              data-partner-link
+              class="btn btn-gold"
+            >
+              Open Partner Broker Link
+            </a>
+            <a href="tools.html" class="btn btn-outline">Open Lot Size Calculator</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <h2>Prop Firm <span class="brand-gradient">Evaluation Notes</span></h2>
+          <p>Update the firms below in <code>site-config.js</code> with whichever funding firms the owner recommends. Always verify live rules on each firm&apos;s official website.</p>
+        </div>
+        <div class="grid-3" id="propFirmsGrid">
+          <article class="card">
+            <h3>[Prop Firm Name 1]</h3>
+            <p style="color: var(--color-text-muted); margin: 10px 0 14px;">
+              [Add evaluation overview, phase targets, and payout notes for this prop firm.]
+            </p>
+            <ul class="check-list">
+              <li>Track daily &amp; max drawdown caps</li>
+              <li>Avoid revenge sizing after losses</li>
+              <li>Use demo testing for EA inputs</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <h3>[Prop Firm Name 2]</h3>
+            <p style="color: var(--color-text-muted); margin: 10px 0 14px;">
+              [Add consistency rule details, profit splits, and account types supported.]
+            </p>
+            <ul class="check-list">
+              <li>Plan profit pacing per trading day</li>
+              <li>Protect green days with breakeven</li>
+              <li>Log every trade in your journal</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <h3>[Prop Firm Name 3]</h3>
+            <p style="color: var(--color-text-muted); margin: 10px 0 14px;">
+              [Add drawdown type (balance vs equity), news rules, and platform notes.]
+            </p>
+            <ul class="check-list">
+              <li>Verify equity vs balance drawdown</li>
+              <li>Check news window restrictions</li>
+              <li>Align bot lot sizes to 0.5%–1% risk</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Structured Multi-Link Footer -->
+  <footer class="footer">
+    <div class="container">
+      <nav class="footer-links" aria-label="Footer navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="tools.html">Forex Resources</a>
+        <a href="bots.html">Trading Bots</a>
+        <a href="brokers.html">Broker &amp; Prop Firm</a>
+        <a href="reviews.html">Reviews</a>
+        <a href="faq.html">FAQ</a>
+        <a href="refund-policy.html">Refund Policy</a>
+        <a href="privacy-policy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Service</a>
+      </nav>
+
+      <!-- Populated automatically from site-config.js -->
+      <div class="footer-socials" id="footerSocials">
+        <a href="#" data-social="tiktok">[TikTok Link]</a>
+        <a href="#" data-social="instagram">[Instagram Link]</a>
+        <a href="#" data-social="youtube">[YouTube Link]</a>
+        <a href="#" data-wa-link="Hi, I would like to learn more about mentorship and bot access.">[WhatsApp Link]</a>
+        <a href="#" data-email-link>[Owner Email]</a>
+      </div>
+
+      <p class="copyright">
+        Copyright &copy; <span id="year">2026</span>
+        <span data-config-text="copyrightOwner">Nexvora Capital</span>. All rights reserved.
+      </p>
+      <p class="disclaimer">
+        Trading forex and synthetic indices involves risk. Educational resources, signals, and automated tools do not guarantee profits. Trade responsibly.
+      </p>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="site-config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

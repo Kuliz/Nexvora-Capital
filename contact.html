@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact | Nexvora Capital</title>
+  <meta name="description" content="Direct owner contact channels and WhatsApp inquiry form (configured via site-config.js)." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Header / Navigation -->
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="index.html" class="logo" data-brand-logo>
+        <img
+          class="brand-logo-img"
+          data-brand-logo-img
+          src="assets/nexvora-logo.png"
+          alt="Nexvora Capital logo"
+        />
+        <span class="brand-logo-text" data-brand-logo-text>
+          <span class="brand-gradient">NEXVORA</span> CAPITAL
+        </span>
+      </a>
+      <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle Menu" aria-expanded="false">
+        ☰
+      </button>
+      <nav class="nav-links" id="navLinks" aria-label="Primary navigation">
+        <a href="index.html">Home</a>
+        <a href="bots.html">Trading Bots</a>
+        <a href="brokers.html">Broker &amp; Prop Firm</a>
+        <a href="mentorship.html">Mentorship Class</a>
+        <a href="tools.html">Tools</a>
+        <a href="reviews.html">Reviews</a>
+        <div class="nav-dropdown">
+          <button type="button" class="dropdown-trigger active-link" aria-expanded="false" aria-haspopup="true">
+            More ▾
+          </button>
+          <div class="dropdown-menu">
+            <a href="about.html">About</a>
+            <a href="faq.html">FAQ</a>
+            <a href="contact.html" class="active-link">Contact</a>
+          </div>
+        </div>
+        <a href="mentorship.html" class="btn btn-gold btn-sm">Enrol Now</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="hero-glow"></div>
+      <div class="container">
+        <span class="badge">DIRECT SUPPORT &amp; ONBOARDING</span>
+        <h1>Contact <span class="brand-gradient" data-config-text="brandName">Nexvora Capital</span></h1>
+        <p class="subtitle">
+          Add the real owner&apos;s phone number, WhatsApp, email, social handles, and location in
+          <code>site-config.js</code> to activate every link below automatically.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container grid-2">
+        <div class="card">
+          <h3>Direct Channels</h3>
+          <div class="contact-list">
+            <div class="contact-row">
+              <span class="contact-label">Owner / Representative</span>
+              <span data-config-text="ownerName">[Owner Full Name]</span>
+            </div>
+            <div class="contact-row">
+              <span class="contact-label">WhatsApp / Phone</span>
+              <a href="#" data-wa-link="Hi, I have an inquiry." data-config-text="phoneDisplay">[+000 000 000 000]</a>
+            </div>
+            <div class="contact-row">
+              <span class="contact-label">Email Support</span>
+              <a href="#" data-email-link data-config-text="supportEmail">[owner@example.com]</a>
+            </div>
+            <div class="contact-row">
+              <span class="contact-label">Social Handle</span>
+              <a href="#" data-social="tiktok">[Owner TikTok Handle]</a>
+            </div>
+            <div class="contact-row">
+              <span class="contact-label">Location</span>
+              <span data-config-text="location">[City, Country]</span>
+            </div>
+          </div>
+          <div class="offer-actions" style="justify-content: flex-start; margin-top: 24px;">
+            <a href="#" data-wa-link="Hi, I would like to get started." class="btn btn-gold">Open WhatsApp Now</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>Quick Enrollment / Inquiry Form</h3>
+          <p style="color: var(--color-text-muted); margin: 8px 0 16px;">
+            Fill out the details below to launch a pre-formatted WhatsApp message straight to the owner&apos;s desk once configured.
+          </p>
+          <form id="contactForm" class="tool-form">
+            <div class="form-group">
+              <label for="cName">Full Name</label>
+              <input type="text" id="cName" placeholder="Your name" required />
+            </div>
+            <div class="form-group">
+              <label for="cTopic">Inquiry Topic</label>
+              <select id="cTopic">
+                <option value="Lifetime License + Bootcamp">Lifetime License + Bootcamp</option>
+                <option value="Monthly Access + Bootcamp">Monthly Access + Bootcamp</option>
+                <option value="MT5 Bot Setup / Technical Support">MT5 Bot Setup / Technical Support</option>
+                <option value="Partner Broker Setup">Partner Broker Setup</option>
+                <option value="General Question">General Question</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="cMessage">Message</label>
+              <textarea id="cMessage" rows="4" placeholder="Tell us about your trading experience and how we can help..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-gold btn-block">Send via WhatsApp</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Structured Multi-Link Footer -->
+  <footer class="footer">
+    <div class="container">
+      <nav class="footer-links" aria-label="Footer navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="tools.html">Forex Resources</a>
+        <a href="bots.html">Trading Bots</a>
+        <a href="brokers.html">Broker &amp; Prop Firm</a>
+        <a href="reviews.html">Reviews</a>
+        <a href="faq.html">FAQ</a>
+        <a href="refund-policy.html">Refund Policy</a>
+        <a href="privacy-policy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Service</a>
+      </nav>
+
+      <!-- Populated automatically from site-config.js -->
+      <div class="footer-socials" id="footerSocials">
+        <a href="#" data-social="tiktok">[TikTok Link]</a>
+        <a href="#" data-social="instagram">[Instagram Link]</a>
+        <a href="#" data-social="youtube">[YouTube Link]</a>
+        <a href="#" data-wa-link="Hi, I would like to learn more about mentorship and bot access.">[WhatsApp Link]</a>
+        <a href="#" data-email-link>[Owner Email]</a>
+      </div>
+
+      <p class="copyright">
+        Copyright &copy; <span id="year">2026</span>
+        <span data-config-text="copyrightOwner">Nexvora Capital</span>. All rights reserved.
+      </p>
+      <p class="disclaimer">
+        Trading forex and synthetic indices involves risk. Educational resources, signals, and automated tools do not guarantee profits. Trade responsibly.
+      </p>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="site-config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

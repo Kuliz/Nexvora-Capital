@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Trader Command Tools & Forex Resources | Nexvora Capital</title>
+  <meta name="description" content="Free Risk & Lot Calculator, Prop Firm Daily Drawdown Guard, and browser-saved Digital Trade Journal." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Header / Navigation -->
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="index.html" class="logo" data-brand-logo>
+        <img
+          class="brand-logo-img"
+          data-brand-logo-img
+          src="assets/nexvora-logo.png"
+          alt="Nexvora Capital logo"
+        />
+        <span class="brand-logo-text" data-brand-logo-text>
+          <span class="brand-gradient">NEXVORA</span> CAPITAL
+        </span>
+      </a>
+      <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle Menu" aria-expanded="false">
+        ☰
+      </button>
+      <nav class="nav-links" id="navLinks" aria-label="Primary navigation">
+        <a href="index.html">Home</a>
+        <a href="bots.html">Trading Bots</a>
+        <a href="brokers.html">Broker &amp; Prop Firm</a>
+        <a href="mentorship.html">Mentorship Class</a>
+        <a href="tools.html" class="active-link">Tools</a>
+        <a href="reviews.html">Reviews</a>
+        <div class="nav-dropdown">
+          <button type="button" class="dropdown-trigger" aria-expanded="false" aria-haspopup="true">
+            More ▾
+          </button>
+          <div class="dropdown-menu">
+            <a href="about.html">About</a>
+            <a href="faq.html">FAQ</a>
+            <a href="contact.html">Contact</a>
+          </div>
+        </div>
+        <a href="mentorship.html" class="btn btn-gold btn-sm">Enrol Now</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="hero-glow"></div>
+      <div class="container">
+        <span class="badge">FOREX RESOURCES · BROWSER-LOCAL TOOLS</span>
+        <h1>Trader <span class="brand-gradient">Command Tools</span></h1>
+        <p class="subtitle">
+          Calculate exact lot sizes, check prop-firm daily drawdown limits, and log your trades locally
+          inside your browser—zero signup required.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container grid-2">
+        <!-- Risk & Lot Calculator -->
+        <div class="card">
+          <h3>Risk &amp; Lot Calculator</h3>
+          <form id="riskForm" class="tool-form">
+            <div class="form-group">
+              <label for="balance">Account Balance ($)</label>
+              <input type="number" id="balance" value="1000" min="1" step="0.01" required />
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="riskPct">Risk Per Trade (%)</label>
+                <input type="number" id="riskPct" value="1" min="0.1" max="100" step="0.1" required />
+              </div>
+              <div class="form-group">
+                <label for="slPips">Stop Loss (Pips / Points)</label>
+                <input type="number" id="slPips" value="20" min="0.1" step="0.1" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="rrRatio">Target Reward-to-Risk (R:R)</label>
+              <input type="number" id="rrRatio" value="2" min="0.1" step="0.1" required />
+            </div>
+            <button type="submit" class="btn btn-gold btn-block">Calculate Risk</button>
+          </form>
+          <div id="riskResult" class="result-box">
+            <div class="result-row">
+              <span>Dollar Risk:</span>
+              <strong id="dollarRisk">$10.00</strong>
+            </div>
+            <div class="result-row">
+              <span>Suggested Lot (Standard FX):</span>
+              <strong id="lotSize">0.05 Lots</strong>
+            </div>
+            <div class="result-row">
+              <span>Projected Target Profit:</span>
+              <strong id="targetProfit">$20.00</strong>
+            </div>
+          </div>
+          <p class="field-hint">
+            Uses standard FX assumption ($10 per pip per 1.00 lot). Verify tick/point value inside MT5 Contract Specifications when trading metals or synthetic indices.
+          </p>
+        </div>
+
+        <!-- Digital Trade Journal -->
+        <div class="card">
+          <div class="card-top-row">
+            <h3>Digital Trade Journal</h3>
+            <div class="inline-actions">
+              <button type="button" id="exportJournalBtn" class="mini-btn">Export CSV</button>
+              <button type="button" id="clearJournalBtn" class="mini-btn mini-btn-danger">Clear</button>
+            </div>
+          </div>
+          <form id="journalForm" class="tool-form">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="pair">Pair / Index</label>
+                <input type="text" id="pair" placeholder="e.g. XAUUSD or EURUSD" required />
+              </div>
+              <div class="form-group">
+                <label for="direction">Direction</label>
+                <select id="direction">
+                  <option value="BUY">BUY</option>
+                  <option value="SELL">SELL</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="pnl">Profit / Loss ($)</label>
+              <input type="number" id="pnl" step="0.01" placeholder="e.g. 25.50 or -10.00" required />
+            </div>
+            <button type="submit" class="btn btn-outline btn-block">Log Trade</button>
+          </form>
+
+          <div class="journal-stats">
+            <div class="j-stat">
+              <span>Trades</span>
+              <strong id="journalCount">0</strong>
+            </div>
+            <div class="j-stat">
+              <span>Win Rate</span>
+              <strong id="journalWinRate">0%</strong>
+            </div>
+            <div class="j-stat">
+              <span>Net P&amp;L</span>
+              <strong id="journalNetPnl">$0.00</strong>
+            </div>
+          </div>
+
+          <div class="journal-list-wrapper">
+            <ul id="journalList" class="journal-list"></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Prop Firm Drawdown Guard -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="card drawdown-card">
+          <div>
+            <h3>Prop-Firm Daily Drawdown Guard</h3>
+            <p style="color: var(--color-text-muted); margin-top: 6px;">
+              Check your maximum daily loss budget and how many consecutive losing trades your risk percentage can absorb.
+            </p>
+          </div>
+          <form id="drawdownForm" class="drawdown-grid">
+            <div class="form-group">
+              <label for="ddBalance">Account Size ($)</label>
+              <input type="number" id="ddBalance" value="10000" min="1" step="1" required />
+            </div>
+            <div class="form-group">
+              <label for="ddLimitPct">Daily Loss Limit (%)</label>
+              <input type="number" id="ddLimitPct" value="5" min="0.5" max="100" step="0.1" required />
+            </div>
+            <div class="form-group">
+              <label for="ddRiskPct">Risk Per Trade (%)</label>
+              <input type="number" id="ddRiskPct" value="1" min="0.1" max="100" step="0.1" required />
+            </div>
+            <div class="form-group dd-btn-wrap">
+              <button type="submit" class="btn btn-gold btn-block">Check Limits</button>
+            </div>
+          </form>
+          <div class="result-box dd-result">
+            <div class="result-row">
+              <span>Max Daily Loss Allowed:</span>
+              <strong id="ddMaxLoss">$500.00</strong>
+            </div>
+            <div class="result-row">
+              <span>Risk Per Trade:</span>
+              <strong id="ddRiskDollar">$100.00</strong>
+            </div>
+            <div class="result-row">
+              <span>Max Losses Before Daily Stop:</span>
+              <strong id="ddMaxLosses">5 trades</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Structured Multi-Link Footer -->
+  <footer class="footer">
+    <div class="container">
+      <nav class="footer-links" aria-label="Footer navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="tools.html">Forex Resources</a>
+        <a href="bots.html">Trading Bots</a>
+        <a href="brokers.html">Broker &amp; Prop Firm</a>
+        <a href="reviews.html">Reviews</a>
+        <a href="faq.html">FAQ</a>
+        <a href="refund-policy.html">Refund Policy</a>
+        <a href="privacy-policy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Service</a>
+      </nav>
+
+      <!-- Populated automatically from site-config.js -->
+      <div class="footer-socials" id="footerSocials">
+        <a href="#" data-social="tiktok">[TikTok Link]</a>
+        <a href="#" data-social="instagram">[Instagram Link]</a>
+        <a href="#" data-social="youtube">[YouTube Link]</a>
+        <a href="#" data-wa-link="Hi, I would like to learn more about mentorship and bot access.">[WhatsApp Link]</a>
+        <a href="#" data-email-link>[Owner Email]</a>
+      </div>
+
+      <p class="copyright">
+        Copyright &copy; <span id="year">2026</span>
+        <span data-config-text="copyrightOwner">Nexvora Capital</span>. All rights reserved.
+      </p>
+      <p class="disclaimer">
+        Trading forex and synthetic indices involves risk. Educational resources, signals, and automated tools do not guarantee profits. Trade responsibly.
+      </p>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="site-config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

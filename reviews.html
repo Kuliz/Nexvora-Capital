@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Reviews & Community Proof | Nexvora Capital</title>
+  <meta name="description" content="Verified review standards and member feedback submission form." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Header / Navigation -->
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="index.html" class="logo" data-brand-logo>
+        <img
+          class="brand-logo-img"
+          data-brand-logo-img
+          src="assets/nexvora-logo.png"
+          alt="Nexvora Capital logo"
+        />
+        <span class="brand-logo-text" data-brand-logo-text>
+          <span class="brand-gradient">NEXVORA</span> CAPITAL
+        </span>
+      </a>
+      <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle Menu" aria-expanded="false">
+        ☰
+      </button>
+      <nav class="nav-links" id="navLinks" aria-label="Primary navigation">
+        <a href="index.html">Home</a>
+        <a href="bots.html">Trading Bots</a>
+        <a href="brokers.html">Broker &amp; Prop Firm</a>
+        <a href="mentorship.html">Mentorship Class</a>
+        <a href="tools.html">Tools</a>
+        <a href="reviews.html" class="active-link">Reviews</a>
+        <div class="nav-dropdown">
+          <button type="button" class="dropdown-trigger" aria-expanded="false" aria-haspopup="true">
+            More ▾
+          </button>
+          <div class="dropdown-menu">
+            <a href="about.html">About</a>
+            <a href="faq.html">FAQ</a>
+            <a href="contact.html">Contact</a>
+          </div>
+        </div>
+        <a href="mentorship.html" class="btn btn-gold btn-sm">Enrol Now</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="hero-glow"></div>
+      <div class="container">
+        <span class="badge">TRANSPARENCY &amp; COMMUNITY FEEDBACK</span>
+        <h1>Reviews &amp; <span class="brand-gradient">Member Proof</span></h1>
+        <p class="subtitle">
+          Only verified member feedback should be published here. Add real testimonials and social
+          proof links once provided by the brand owner.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container grid-3">
+        <article class="card">
+          <span class="step-num">01</span>
+          <h3>Bootcamp Clarity</h3>
+          <p style="color: var(--color-text-muted); margin-top: 8px;">
+            Students evaluate whether Smart Money Concepts, entry confirmation, and risk psychology are explained clearly enough to trade independently.
+          </p>
+        </article>
+        <article class="card">
+          <span class="step-num">02</span>
+          <h3>Risk &amp; Breakeven Discipline</h3>
+          <p style="color: var(--color-text-muted); margin-top: 8px;">
+            Bot users test licensed Expert Advisors across demo and live conditions focusing on drawdown control and early breakeven protection.
+          </p>
+        </article>
+        <article class="card">
+          <span class="step-num">03</span>
+          <h3>Ongoing Support</h3>
+          <p style="color: var(--color-text-muted); margin-top: 8px;">
+            Community members rate responsiveness during MT5 setup, input tuning, and ongoing market structure reviews after initial onboarding.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container grid-2">
+        <div class="card">
+          <h3>Verified Review Standard</h3>
+          <p style="color: var(--color-text-muted); margin: 12px 0 18px;">
+            No fabricated quotes or guaranteed-profit claims are pre-loaded here. Only real reviews
+            submitted by active mentorship students or MT5 bot licensees—after consent and verification—should be displayed publicly.
+          </p>
+          <ul class="check-list">
+            <li>Link the owner&apos;s social channel in <code>site-config.js</code> for live breakdowns</li>
+            <li>Offer demo setup walkthroughs before members go live</li>
+            <li>Encourage members to track win rates using the Digital Trade Journal</li>
+          </ul>
+          <div class="offer-actions" style="justify-content: flex-start; margin-top: 22px;">
+            <a href="#" data-social="tiktok" class="btn btn-outline">[Owner TikTok Channel]</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>Submit Your Experience</h3>
+          <p style="color: var(--color-text-muted); margin: 8px 0 16px;">
+            Once the owner&apos;s WhatsApp number is set in <code>site-config.js</code>, this form opens a pre-filled WhatsApp message directly to their desk.
+          </p>
+          <form id="reviewForm" class="tool-form">
+            <div class="form-group">
+              <label for="revName">Your Name / Trading Handle</label>
+              <input type="text" id="revName" placeholder="Your name or handle" required />
+            </div>
+            <div class="form-group">
+              <label for="revProgram">Program / Bot Used</label>
+              <select id="revProgram">
+                <option value="Forex Bootcamp & Mentorship">Forex Bootcamp &amp; Mentorship</option>
+                <option value="Bot / EA 1">[Bot / EA Name 1]</option>
+                <option value="Bot / EA 2">[Bot / EA Name 2]</option>
+                <option value="Lifetime License">Lifetime License</option>
+                <option value="Monthly Access">Monthly Access</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="revText">Your Honest Review</label>
+              <textarea id="revText" rows="4" placeholder="Share what helped you most and how your setup experience went..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-gold btn-block">Send Review on WhatsApp</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Structured Multi-Link Footer -->
+  <footer class="footer">
+    <div class="container">
+      <nav class="footer-links" aria-label="Footer navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="tools.html">Forex Resources</a>
+        <a href="bots.html">Trading Bots</a>
+        <a href="brokers.html">Broker &amp; Prop Firm</a>
+        <a href="reviews.html">Reviews</a>
+        <a href="faq.html">FAQ</a>
+        <a href="refund-policy.html">Refund Policy</a>
+        <a href="privacy-policy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Service</a>
+      </nav>
+
+      <!-- Populated automatically from site-config.js -->
+      <div class="footer-socials" id="footerSocials">
+        <a href="#" data-social="tiktok">[TikTok Link]</a>
+        <a href="#" data-social="instagram">[Instagram Link]</a>
+        <a href="#" data-social="youtube">[YouTube Link]</a>
+        <a href="#" data-wa-link="Hi, I would like to learn more about mentorship and bot access.">[WhatsApp Link]</a>
+        <a href="#" data-email-link>[Owner Email]</a>
+      </div>
+
+      <p class="copyright">
+        Copyright &copy; <span id="year">2026</span>
+        <span data-config-text="copyrightOwner">Nexvora Capital</span>. All rights reserved.
+      </p>
+      <p class="disclaimer">
+        Trading forex and synthetic indices involves risk. Educational resources, signals, and automated tools do not guarantee profits. Trade responsibly.
+      </p>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="site-config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
